@@ -12,6 +12,6 @@ For example:
     (bind-key (kbd "<f2> t 1") (defun my/message1 () (interactive) (message "Messag1")))
     (bind-key (kbd "<f2> t 2") (defun my/message2 () (interactive) (message "Messag2")))
 
-Now when you press f2, you will see `[t] message-menu`
+Now when you press f2, you will see =[t] message-menu=
 
 Source: http://www.emacswiki.org/emacs/PrefixKey
