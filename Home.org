@@ -6,12 +6,12 @@ Sometimes you have a deeper menu structure, but the name of a *group* of keys ap
 This can be done via `define-prefix-command`.
 
 For example:  
-
+ #+BEGIN_EXAMPLE
     (define-prefix-command 'message-menu)
     (bind-key (kbd "<f2> t") 'message-menu)
     (bind-key (kbd "<f2> t 1") (defun my/message1 () (interactive) (message "Messag1")))
     (bind-key (kbd "<f2> t 2") (defun my/message2 () (interactive) (message "Messag2")))
-
+#+END_EXAMPLE
 Now when you press f2, you will see =[t] message-menu=
 
 Source: http://www.emacswiki.org/emacs/PrefixKey
